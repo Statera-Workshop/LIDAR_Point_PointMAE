@@ -1,0 +1,17 @@
+{
+ "name": "pts_pointmae",
+ "group": "POINT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, above chance",
+ "metric": "val accuracy",
+ "value": 0.9798,
+ "chance": 0.9486,
+ "first10_loss": 0.12561,
+ "last10_loss": 0.07152,
+ "gpu_h": 0.007,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-16 16:19",
+ "notes": "chance = probe on the random-init encoder; majority class 0.813; train 17487 / val 8741 objects; steps 4000"
+}
